@@ -1,0 +1,3 @@
+interface:
+  display_name: "PDF Paper Translate"
+  short_description: "Translate research PDFs into Markdown with figures"
